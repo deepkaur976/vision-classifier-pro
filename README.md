@@ -116,3 +116,8 @@ The confusion matrix generated during training is available here:
 **Deep Kaur**
 
 B.Tech Computer Science and Engineering
+
+
+## Application Output
+
+![Vision Classifier Pro Output](assets/vision-classifier-output.png.webp)
