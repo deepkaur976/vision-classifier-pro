@@ -1,0 +1,76 @@
+{
+  "airplane": {
+    "precision": 0.7972972972972973,
+    "recall": 0.885,
+    "f1-score": 0.8388625592417062,
+    "support": 1000.0
+  },
+  "automobile": {
+    "precision": 0.9191820837390458,
+    "recall": 0.944,
+    "f1-score": 0.9314257523433646,
+    "support": 1000.0
+  },
+  "bird": {
+    "precision": 0.8529032258064516,
+    "recall": 0.661,
+    "f1-score": 0.7447887323943662,
+    "support": 1000.0
+  },
+  "cat": {
+    "precision": 0.7594771241830065,
+    "recall": 0.581,
+    "f1-score": 0.658356940509915,
+    "support": 1000.0
+  },
+  "deer": {
+    "precision": 0.8252427184466019,
+    "recall": 0.765,
+    "f1-score": 0.7939802802283342,
+    "support": 1000.0
+  },
+  "dog": {
+    "precision": 0.7838709677419354,
+    "recall": 0.729,
+    "f1-score": 0.755440414507772,
+    "support": 1000.0
+  },
+  "frog": {
+    "precision": 0.703288490284006,
+    "recall": 0.941,
+    "f1-score": 0.804961505560308,
+    "support": 1000.0
+  },
+  "horse": {
+    "precision": 0.8323970037453183,
+    "recall": 0.889,
+    "f1-score": 0.8597678916827853,
+    "support": 1000.0
+  },
+  "ship": {
+    "precision": 0.9282744282744283,
+    "recall": 0.893,
+    "f1-score": 0.910295616717635,
+    "support": 1000.0
+  },
+  "truck": {
+    "precision": 0.8506375227686703,
+    "recall": 0.934,
+    "f1-score": 0.8903717826501429,
+    "support": 1000.0
+  },
+  "accuracy": 0.8222,
+  "macro avg": {
+    "precision": 0.8252570862286761,
+    "recall": 0.8221999999999999,
+    "f1-score": 0.8188251475836328,
+    "support": 10000.0
+  },
+  "weighted avg": {
+    "precision": 0.8252570862286761,
+    "recall": 0.8222,
+    "f1-score": 0.818825147583633,
+    "support": 10000.0
+  },
+  "test_accuracy": 0.8222000002861023
+}
