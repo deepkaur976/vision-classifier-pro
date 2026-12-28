@@ -1,6 +1,7 @@
 # Vision Classifier Pro
 ### Image Classification with Explainable AI (Grad-CAM)
 
+🚀 **Live Demo:** [Click here to try Vision Classifier Pro](https://vision-classifier-pro.streamlit.app)
 Vision Classifier Pro is a Streamlit-based image classification application that combines a custom Convolutional Neural Network (CNN), MobileNetV2 transfer learning, and Grad-CAM visual explanations.
 
 The app accepts an uploaded image or a camera capture, predicts likely classes, displays the **top 5 predictions with confidence scores**, and uses Grad-CAM to highlight image regions that influenced the prediction.
